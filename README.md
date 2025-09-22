@@ -1,1 +1,3 @@
-# smart-calendar-manager-76779
+# Project Repository
+
+This is the initial README file for the project.
